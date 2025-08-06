@@ -34,14 +34,6 @@ module.exports = {
       exposes: {
         "./Profile": "./src/Profile.tsx",
       },
-      shared: {
-        react: { singleton: true, requiredVersion: "^18.0.0", eager: false },
-        "react-dom": {
-          singleton: true,
-          requiredVersion: "^18.0.0",
-          eager: false,
-        },
-      },
     }),
     new HtmlWebpackPlugin({
       template: "./public/index.html",
